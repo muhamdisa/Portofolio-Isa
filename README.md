@@ -1,11 +1,11 @@
 # Hi there, I'm Muhamad Isa 👋
 
-An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 years of hands-on onshore field experience in high-stakes **Oil & Gas** and high-enthalpy **Geothermal** drilling operations. I specialize in parsing real-time parameters and subsurface data arrays directly at the wellsite to ensure optimal well delivery and hazard mitigation.
+An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 years of hands-on onshore field experience in high-stakes **Oil & Gas** and high-enthalpy **Geothermal** drilling operations. I specialize in parsing real-time sensor parameters, optimizing wellsite hydraulics, and synthesizing raw ASCII data arrays into compliant regulatory deliverables.
 
 ---
 
 ### 🛠️ What I Do
-* **Real-Time Operations:** Simultaneously track 28+ drilling, dynamic pressure, and thermal parameters (WOB, Torque, SPP, RPM, Flow Rates) directly from the rig sensors.
+* **Real-Time Operations:** Simultaneously track 28+ drilling, dynamic pressure, and thermal parameters (WOB, Torque, SPP, RPM, Flow Rates) directly from the rig floor.
 * **Database & Data Management:** Streamline, parse, and validate raw wellbore time/depth data arrays utilizing **ASCII database formats** to ensure high-fidelity logging outputs.
 * **Pressure & Fluid Hydraulics:** Monitor dynamic Equivalent Circulating Density (ECD) against fracture thresholds and analyze real-time mud cooling loop efficiency.
 * **Formation Evaluation:** Specialized in quantitative cutting description and conducting daily Methylene Blue Tests (MBT) to map reactive clay/cap rock transitions.
@@ -24,28 +24,29 @@ An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 year
 
 ---
 
-### 📂 Highlighted Technical Case Studies
+### 📂 Key Wellsite Deliverables & Project Portfolios
 
-#### 🎛️ 1. Dynamic Hydraulics & Wellbore Safety (ECD Optimization)
-* **Objective:** Prevent induced formation fracturing and structural pack-offs during critical trips.
-* **Approach:** Evaluated real-time surge/swab conditions and monitored annular velocities by linking active mud systems to digital logging frameworks.
-* **Impact:** Maintained zero well control incidents and contributed to a **±15% reduction in rig Non-Productive Time (NPT)**.
+#### 📊 1. Formation & Fluid Evaluation Logs (Mud, Gas Ratio & Composite Logging)
+* **Scope:** Generated and quality-controlled high-resolution Lithological Mud Logs, Gas Ratio Logs ($C_1$-$C_5$), and Composite Logs.
+* **Execution:** Logged 2-hour interval cuttings (sandstone, shale, coal, limestone) and analyzed gas chromatography chromatograms in real-time to pinpoint hydrocarbon-bearing zones and fluid contacts.
+* **Outcome:** Consolidated complex geologic and hydrocarbon indicators into high-fidelity, client-ready **LogPlot** templates for daily stakeholder decisions.
 
-#### 🗺️ 2. Subsurface Clay Alteration Mapping (MBT & XRD)
-* **Objective:** Establish dynamic casing seat selection inside highly reactive smectite cap rocks.
-* **Approach:** Performed daily on-site **Methylene Blue Tests (MBT)** on cutting samples, integrating raw data with XRD semi-quantitative mineralogy data to map structural transition zones.
-* **Impact:** Successfully isolated unstable clay zones before drilling target production reservoirs, preventing potential pipe sticking.
+#### 📈 2. Wellbore Stability & Pressure Engineering (Pressure Log & D-Exp Analysis)
+* **Scope:** Generated real-time Pressure Logs and calculated normalized Corrected D-Exponent ($d_{cx}$) trends to model compaction.
+* **Execution:** Processed raw ASCII drilling data arrays (ROP, RPM, WOB) to separate lithology changes from genuine pore pressure build-up. Managed ECD limits to avert fluid influx and pack-offs.
+* **Outcome:** Delivered early-warning indicators for overpressured shales, maintaining a zero wellbore collapse track record.
 
-#### 🌬️ 3. Aerated Drilling Operations & Loss Management
-* **Objective:** Maintain drilling progress and cuttings transport during Total Loss Circulation (TLC) incidents.
-* **Approach:** Managed surface equipment configurations, including the Rotating Control Device (RCD) and Blooie line-up. Optimized the critical balance of Mud Pump output (**GPM**) and Compressor flow (**CFM**) to maintain stable bottom-hole pressures.
+#### 📋 3. Operational Integrity Logs & Reporting (Drilling Log & Final Well Report)
+* **Scope:** Managed live Drilling Logs, executed Daily Monitoring protocols, and compiled the Final Well Report (FWR).
+* **Execution:** Logged high-frequency parameter trends, casing tallies, and cementing metrics. Structured operational events (like transitioning to Aerated Drilling setups during "blong" total losses) into technical logs.
+* **Outcome:** Delivered the comprehensive FWR and fully validated digital ASCII databases matching rigorous KKKS and SKK Migas reporting standards.
 
 ---
 
 ### 📊 Rig & Field Footprint
 Throughout my career, I have worked across prominent Indonesian KKKS blocks and geothermal prospects:
-* **Oil & Gas (Pertamina EP):** Akasia Bagus (Development), Subang (Development), Jatibarang (Development).
-* **Geothermal (PGE, Sarulla Ops, KS Orka):** Patuha, Ulubelu, Sarulla, Sorik Marapi.
+* **Oil & Gas (Pertamina EP, Texcal Mahato, EMP):** Mahato, Bahorok, Malacca Strait, Tomori, Akasia Bagus, Subang, Dieng, Cilamaya Utara and Bambu Besar
+* **Geothermal (PGE, Sarulla Ops, Geodipa, KS Orka):** Patuha, Kamojang, Karaha, Dieng, Ulubelu, Sarulla, Bitung, Sorik Marapi.
 
 ---
 
