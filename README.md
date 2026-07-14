@@ -1,5 +1,3 @@
-# Portofolio-Isa
-A GitHub Profile README serving as a digital landing page. It showcases 4+ years of Oil &amp; Gas and Geothermal field experience, highlighting real-time drilling data engineering, clay mapping (MBT/XRD), and the synthesis of raw ASCII database arrays. Displays practical case studies and asset footprints to market technical fieldwork to recruiters.
 # Hi there, I'm Muhamad Isa 👋
 
 An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 years of hands-on onshore field experience in high-stakes **Oil & Gas** and high-enthalpy **Geothermal** drilling operations. I specialize in parsing real-time parameters and subsurface data arrays directly at the wellsite to ensure optimal well delivery and hazard mitigation.
@@ -46,7 +44,7 @@ An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 year
 
 ### 📊 Rig & Field Footprint
 Throughout my career, I have worked across prominent Indonesian KKKS blocks and geothermal prospects:
-* **Oil & Gas (Pertamina EP):** Akasia Bagus (HTHP Exploration), Subang (Exploitation), Jatibarang (Development).
+* **Oil & Gas (Pertamina EP):** Akasia Bagus (Development), Subang (Development), Jatibarang (Development).
 * **Geothermal (PGE, Sarulla Ops, KS Orka):** Patuha, Ulubelu, Sarulla, Sorik Marapi.
 
 ---
