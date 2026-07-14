@@ -28,19 +28,30 @@ An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 year
 
 #### 📊 1. Formation & Fluid Evaluation Logs (Mud, Gas Ratio & Composite Logging)
 * **Scope:** Generated and quality-controlled high-resolution Lithological Mud Logs, Gas Ratio Logs ($C_1$-$C_5$), and Composite Logs.
-* **Execution:** Logged 2-hour interval cuttings (sandstone, shale, coal, limestone) and analyzed gas chromatography chromatograms in real-time to pinpoint hydrocarbon-bearing zones and fluid contacts.
-* **Outcome:** Consolidated complex geologic and hydrocarbon indicators into high-fidelity, client-ready **LogPlot** templates for daily stakeholder decisions.
+* **Execution:** Logged 2-hour interval cuttings (sandstone, shale, coal, limestone) and analyzed gas chromatography chromatograms in real-time.
+* **Proof Deliverables:**
+  * [📄 View Sample Anonymized Mud Log (PDF)](./portfolio/sample_mud_log.pdf)
+  * [📄 View Sample Composite Stratigraphy Log](./portfolio/sample_composite_log.pdf)
+
+<p align="left">
+  <img src="./portfolio/mud_logging_screenshot.png" width="45%" alt="Mud Log Setup" />
+  <img src="./portfolio/rig_field_photo.jpg" width="45%" alt="Rig Floor Monitoring" />
+</p>
+_Left: Real-time sensor layout setup. Right: Field deployment during geothermal section operations._
 
 #### 📈 2. Wellbore Stability & Pressure Engineering (Pressure Log & D-Exp Analysis)
 * **Scope:** Generated real-time Pressure Logs and calculated normalized Corrected D-Exponent ($d_{cx}$) trends to model compaction.
-* **Execution:** Processed raw ASCII drilling data arrays (ROP, RPM, WOB) to separate lithology changes from genuine pore pressure build-up. Managed ECD limits to avert fluid influx and pack-offs.
-* **Outcome:** Delivered early-warning indicators for overpressured shales, maintaining a zero wellbore collapse track record.
+* **Execution:** Processed raw ASCII drilling data arrays (ROP, RPM, WOB) to separate lithology changes from genuine pore pressure build-up.
+* **Proof Deliverables:**
+  * [📊 View Analyzed D-Exponent Array Log](./portfolio/dexp_chart.png)
 
 #### 📋 3. Operational Integrity Logs & Reporting (Drilling Log & Final Well Report)
 * **Scope:** Managed live Drilling Logs, executed Daily Monitoring protocols, and compiled the Final Well Report (FWR).
-* **Execution:** Logged high-frequency parameter trends, casing tallies, and cementing metrics. Structured operational events (like transitioning to Aerated Drilling setups during "blong" total losses) into technical logs.
-* **Outcome:** Delivered the comprehensive FWR and fully validated digital ASCII databases matching rigorous KKKS and SKK Migas reporting standards.
+* **Execution:** Logged high-frequency parameter trends, casing tallies, and cementing metrics.
+* **Proof Deliverables:**
+  * [📄 View Final Well Report Structure Example](./portfolio/fwr_table_of_contents.pdf)
 
+---
 ---
 
 ### 📊 Rig & Field Footprint
