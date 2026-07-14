@@ -80,17 +80,8 @@ Throughout my career, I have worked across prominent Indonesian KKKS blocks and 
   <img src="./portfolio/aerated_drilling_blooie.jpg" width="31%" alt="Aerated Drilling Flow" />
 </p>
 
-_From left to right: On-site land rig deployment; Mud logging and data engineer workspace layout; Active Blooie line returns monitoring during a Total Loss operation._
+_From left to right: On-site land rig deployment; Mud logging and data engineer workspace layout; Returns monitoring during a Total Loss operation._
 
-#### 🎥 Field Video Clips (Click image to play)
-*Since GitHub Markdown does not support embedded native video players, these templates are linked to play clips directly from your repository folder:*
-
-<p align="left">
-  <a href="./portfolio/video_rig_floor.mp4"><img src="./portfolio/video_thumbnail_1.png" width="45%" alt="Play Rig Floor Video" /></a>
-  <a href="./portfolio/video_blooie_line.mp4"><img src="./portfolio/video_thumbnail_2.png" width="45%" alt="Play Blooie Line Video" /></a>
-</p>
-
-_Left: Watch real-time parameter variations during a connection drop. Right: Watch flow returns during high-pressure aeration injection._
 
 ---
 
