@@ -9,7 +9,7 @@ An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 year
 * **Database & Data Management:** Streamline, parse, and validate raw wellbore time/depth data arrays utilizing **ASCII database formats** to ensure high-fidelity logging outputs.
 * **Pressure & Fluid Hydraulics:** Monitor dynamic Equivalent Circulating Density (ECD) against fracture thresholds and analyze real-time mud cooling loop efficiency.
 * **Formation Evaluation:** Specialized in quantitative cutting description and conducting daily Methylene Blue Tests (MBT) to map reactive clay/cap rock transitions.
-* **Drilling Troubleshooting:** Hands-on experience managing operational anomalies (such as "blong" or severe losses) and handling **Aerated Drilling Systems** line-ups.
+* **Drilling Troubleshooting:** Hands-on experience managing operational anomalies (such as "blong" or severe losses)
 
 ---
 
