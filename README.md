@@ -1,6 +1,6 @@
 # Hi there, I'm Muhamad Isa 👋
 
-An experienced **Senior Data, Pressure & Mud Logging Engineer** with over 4 years of hands-on onshore field experience in high-stakes **Oil & Gas** and high-enthalpy **Geothermal** drilling operations. I specialize in parsing real-time sensor parameters, optimizing wellsite hydraulics, interpreting raw ASCII data arrays, and identifying early-stage downhole hazards.
+An experienced **Drilling Data, Pressure & Mud Logging Engineer** with over 4 years of hands-on onshore field experience in high-stakes **Oil & Gas** and high-enthalpy **Geothermal** drilling operations. I specialize in parsing real-time sensor parameters, optimizing wellsite hydraulics, interpreting raw ASCII data arrays, and identifying early-stage downhole hazards.
 
 ---
 
